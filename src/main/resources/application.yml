@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: jdbc-table-mover
+
+  datasource:
+    source:
+      jdbc-url: jdbc:postgresql://localhost:5432/postgres?currentSchema=table_mover
+      username: postgres
+      password: posgres
+#      driver-class-name: org.postgresql.Driver
+    target:
+      jdbc-url: jdbc:postgresql://localhost:5432/postgres?currentSchema=table_mover
+      username: postgres
+      password: posgres
+#      driver-class-name: org.postgresql.Driver
+options:
+  source-table: source
+  target-table: target
+  batch-size: 1000
